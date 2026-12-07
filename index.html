@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>FM Optimize — Otimização do Windows</title>
+  <title>FM Optimize — Otimização para Windows</title>
   <meta name="description" content="FM Optimize é um app desktop para Windows 10/11 com 68 scripts de otimização: desempenho, privacidade, limpeza e debloat em uma interface só. Download gratuito.">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#08080e">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef7ff">
-  <meta property="og:title" content="FM Optimize — Otimização do Windows">
+  <meta property="og:title" content="FM Optimize — Otimização para Windows">
   <meta property="og:description" content="App desktop para Windows 10/11 com 68 scripts de desempenho, privacidade, limpeza e debloat em uma interface só. Download gratuito.">
   <meta property="og:url" content="https://fmoptimize.vercel.app">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://fmoptimize.vercel.app/assets/screenshots/main.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FM Optimize — Otimização do Windows">
+  <meta name="twitter:title" content="FM Optimize — Otimização para Windows">
   <meta name="twitter:description" content="68 scripts de desempenho, privacidade, limpeza e debloat para Windows 10/11 em um app desktop. Download gratuito.">
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
   <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
@@ -25,295 +25,482 @@
 </head>
 <body>
 
-  <!-- Ambient background (CSS only) -->
-  <div class="ambient" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-glow ambient-glow-a"></span>
+    <span class="ambient-glow ambient-glow-b"></span>
+  </div>
 
-  <!-- NAV -->
-  <nav class="navbar">
-    <div class="nav-logo"><span translate="no">OPTIMIZE</span></div>
+  <nav class="navbar" id="navbar">
+    <a class="nav-logo" href="#hero" aria-label="FM Optimize, início">
+      <span class="nav-logo-mark" aria-hidden="true">FM</span>
+      <span class="nav-logo-name" translate="no">Optimize</span>
+    </a>
     <div class="nav-links">
-      <a href="#acoes">Ações</a>
-      <a href="#builds">Builds</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#download">Download</a>
       <a href="#historico">Histórico</a>
       <a href="#faq">FAQ</a>
       <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">
-        <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-        <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.55 1.55M17.55 17.55l1.55 1.55M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.55-1.55M17.55 6.45l1.55-1.55"/></svg>
+        <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.1A8.5 8.5 0 1 1 9.9 3.8a6.7 6.7 0 0 0 10.3 10.3z"/></svg>
       </button>
-      <a href="#builds" class="btn-nav desktop-only">Baixar</a>
+      <a href="#download" class="btn-nav desktop-only">Baixar</a>
       <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
       </button>
     </div>
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-      <a href="#acoes">Ações</a>
-      <a href="#builds">Builds</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#download">Download</a>
       <a href="#historico">Histórico</a>
       <a href="#faq">FAQ</a>
-      <a href="#builds">Baixar</a>
+      <a href="#download" class="mobile-menu-cta">Baixar para Windows</a>
     </div>
   </nav>
 
-  <!-- HERO -->
-  <section id="hero" class="hero">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <p class="kicker">app desktop para Windows</p>
-        <h1 class="hero-title">FM <span>OPTIMIZE</span></h1>
-        <p class="hero-subtitle">Desempenho, privacidade, limpeza e debloat em uma interface só.</p>
-        <p class="hero-desc"><span class="counter" data-target="68">0</span> scripts de otimização para Windows 10/11, com explicação de cada ajuste e registro do que já foi aplicado — sem caçar comandos soltos pela internet.</p>
-        <div class="hero-actions">
-          <a href="#builds" class="btn-primary" id="heroDownloadBtn" translate="no">Baixar para Windows</a>
-          <a href="https://github.com/FelipeMeloGomes/FM_Optimization" class="btn-secondary" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>App desktop para Windows 10/11</span>
+          </p>
+          <h1 class="hero-title">
+            <span class="hero-title-top">Seu Windows,</span>
+            <span class="hero-title-main">em <span class="accent-text">forma.</span></span>
+          </h1>
+          <p class="hero-lead">O <strong>FM Optimize</strong> reúne 68 ajustes de desempenho, privacidade, limpeza e debloat em um app claro — com explicação do que cada script faz antes de tocar no sistema.</p>
+          <div class="hero-actions">
+            <a href="#download" class="btn-primary" id="heroDownloadBtn">
+              <span>Baixar para Windows</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 19h14"/></svg>
+            </a>
+            <a href="https://github.com/FelipeMeloGomes/FM_Optimization" class="btn-secondary" target="_blank" rel="noopener noreferrer">
+              <span>Ver no GitHub</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <div class="hero-proof" aria-label="Informações principais">
+            <div class="proof-item">
+              <span class="proof-value"><span class="counter" data-target="68">0</span></span>
+              <span class="proof-label">scripts prontos</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">64-bit</span>
+              <span class="proof-label">Windows 10 e 11</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">Seguro</span>
+              <span class="proof-label">admin só quando precisa</span>
+            </div>
+          </div>
+          <div class="hero-meta">
+            <span class="meta-pill is-loading" id="badgeVersion">versão —</span>
+            <span class="meta-pill is-loading" id="badgeStars">★ —</span>
+            <span class="meta-pill meta-pill-muted">download gratuito</span>
+          </div>
         </div>
-        <div class="hero-badges">
-          <span class="badge is-loading" id="badgeVersion">v—</span>
-          <span class="badge"><span class="counter" data-target="68">0</span> scripts</span>
-          <span class="badge is-loading" id="badgeStars">★ —</span>
-        </div>
-      </div>
 
-      <div class="hero-panel">
-        <div class="desktop-mock" id="heroDesktop" role="img" aria-label="Ilustração animada de um computador desktop exibindo o FM Optimize">
-          <div class="desktop-glow" aria-hidden="true"></div>
-          <div class="desktop-float">
-            <div class="desktop-bob">
-            <div class="monitor">
-              <div class="monitor-frame">
-                <div class="monitor-screen">
-                  <div class="screen-ui">
-                    <div class="screen-topbar">
-                      <div class="screen-dots" aria-hidden="true">
-                        <span></span><span></span><span></span>
+        <div class="hero-panel">
+          <div class="desktop-mock" id="heroDesktop" role="img" aria-label="Ilustração animada de um computador desktop exibindo o FM Optimize">
+            <div class="desktop-glow" aria-hidden="true"></div>
+            <div class="desktop-float">
+              <div class="desktop-bob">
+                <div class="monitor">
+                  <div class="monitor-frame">
+                    <div class="monitor-screen">
+                      <div class="screen-ui">
+                        <div class="screen-topbar">
+                          <div class="screen-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                          </div>
+                          <span class="screen-title" translate="no">FM Optimize</span>
+                          <span class="screen-pill" id="screenVersion">v—</span>
+                        </div>
+                        <div class="screen-body">
+                          <aside class="screen-sidebar" aria-hidden="true">
+                            <span class="s-nav active"></span>
+                            <span class="s-nav"></span>
+                            <span class="s-nav"></span>
+                            <span class="s-nav"></span>
+                            <span class="s-nav"></span>
+                          </aside>
+                          <div class="screen-main">
+                            <div class="screen-metric-row">
+                              <div class="screen-metric">
+                                <span class="s-label">CPU</span>
+                                <div class="s-bar"><span class="s-fill s-fill-cpu"></span></div>
+                                <span class="s-val" data-count="cpu">18%</span>
+                              </div>
+                              <div class="screen-metric">
+                                <span class="s-label">RAM</span>
+                                <div class="s-bar"><span class="s-fill s-fill-ram"></span></div>
+                                <span class="s-val" data-count="ram">14%</span>
+                              </div>
+                            </div>
+                            <div class="screen-cards">
+                              <div class="screen-card">
+                                <span class="s-card-icon" aria-hidden="true">
+                                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4.5 6.2V11c0 4.7 3.2 7.9 7.5 9.5 4.3-1.6 7.5-4.8 7.5-9.5V6.2L12 3Z"/><path d="m9 12 2 2 4-5"/></svg>
+                                </span>
+                                <div class="s-card-lines">
+                                  <span class="s-line w-70"></span>
+                                  <span class="s-line w-45 dim"></span>
+                                </div>
+                                <span class="s-badge">OK</span>
+                              </div>
+                              <div class="screen-card">
+                                <span class="s-card-icon" aria-hidden="true">
+                                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14h4l2 5 4-14 2 9h4"/></svg>
+                                </span>
+                                <div class="s-card-lines">
+                                  <span class="s-line w-60"></span>
+                                  <span class="s-line w-40 dim"></span>
+                                </div>
+                                <span class="s-badge">OK</span>
+                              </div>
+                              <div class="screen-card">
+                                <span class="s-card-icon" aria-hidden="true">
+                                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14"/><path d="M9 7V5h6v2"/><path d="M7 7l1 12h8l1-12"/></svg>
+                                </span>
+                                <div class="s-card-lines">
+                                  <span class="s-line w-55"></span>
+                                  <span class="s-line w-35 dim"></span>
+                                </div>
+                                <span class="s-badge pulse">...</span>
+                              </div>
+                            </div>
+                            <div class="screen-progress">
+                              <div class="s-progress-head">
+                                <span class="s-line w-30 dim"></span>
+                                <span class="s-progress-pct">68 scripts</span>
+                              </div>
+                              <div class="s-progress-track"><span class="s-progress-fill"></span></div>
+                            </div>
+                          </div>
+                        </div>
                       </div>
-                      <span class="screen-title" translate="no">FM Optimize</span>
-                      <span class="screen-pill" id="screenVersion">v—</span>
-                    </div>
-                    <div class="screen-body">
-                      <aside class="screen-sidebar" aria-hidden="true">
-                        <span class="s-nav active"></span>
-                        <span class="s-nav"></span>
-                        <span class="s-nav"></span>
-                        <span class="s-nav"></span>
-                        <span class="s-nav"></span>
-                      </aside>
-                      <div class="screen-main">
-                        <div class="screen-metric-row">
-                          <div class="screen-metric">
-                            <span class="s-label">CPU</span>
-                            <div class="s-bar"><span class="s-fill s-fill-cpu"></span></div>
-                            <span class="s-val" data-count="cpu">18%</span>
-                          </div>
-                          <div class="screen-metric">
-                            <span class="s-label">RAM</span>
-                            <div class="s-bar"><span class="s-fill s-fill-ram"></span></div>
-                            <span class="s-val" data-count="ram">14%</span>
-                          </div>
-                        </div>
-                        <div class="screen-cards">
-                          <div class="screen-card">
-                            <span class="s-card-icon" aria-hidden="true">
-                              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                            </span>
-                            <div class="s-card-lines">
-                              <span class="s-line w-70"></span>
-                              <span class="s-line w-45 dim"></span>
-                            </div>
-                            <span class="s-badge">OK</span>
-                          </div>
-                          <div class="screen-card">
-                            <span class="s-card-icon" aria-hidden="true">
-                              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                            </span>
-                            <div class="s-card-lines">
-                              <span class="s-line w-60"></span>
-                              <span class="s-line w-40 dim"></span>
-                            </div>
-                            <span class="s-badge">OK</span>
-                          </div>
-                          <div class="screen-card">
-                            <span class="s-card-icon" aria-hidden="true">
-                              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
-                            </span>
-                            <div class="s-card-lines">
-                              <span class="s-line w-55"></span>
-                              <span class="s-line w-35 dim"></span>
-                            </div>
-                            <span class="s-badge pulse">...</span>
-                          </div>
-                        </div>
-                        <div class="screen-progress">
-                          <div class="s-progress-head">
-                            <span class="s-line w-30 dim"></span>
-                            <span class="s-progress-pct">68 scripts</span>
-                          </div>
-                          <div class="s-progress-track"><span class="s-progress-fill"></span></div>
-                        </div>
-                      </div>
+                      <div class="screen-sheen" aria-hidden="true"></div>
                     </div>
                   </div>
-                  <div class="screen-sheen" aria-hidden="true"></div>
+                  <div class="monitor-chin">
+                    <span class="monitor-brand" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <div class="monitor-stand" aria-hidden="true">
+                  <div class="stand-neck"></div>
+                  <div class="stand-base"></div>
                 </div>
               </div>
-              <div class="monitor-chin">
-                <span class="monitor-brand" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="hero-note">Ilustração do app — o painel real mostra os dados da sua máquina.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="spec-strip" aria-label="Especificações rápidas">
+      <div class="container spec-strip-inner">
+        <div class="spec-item">
+          <span class="spec-k">Plataforma</span>
+          <span class="spec-v">Windows 10/11</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-k">Arquitetura</span>
+          <span class="spec-v">64 bits</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-k">Tipo</span>
+          <span class="spec-v">App desktop (Electron)</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-k">Código</span>
+          <span class="spec-v">Aberto no GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="section">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="section-index">01 / Recursos</p>
+            <h2 class="section-title">Tudo o que seu PC precisa.<br><span class="title-muted">Nada que ele não precise.</span></h2>
+          </div>
+          <p class="section-lead">Cada ajuste vem com explicação, registro do que foi aplicado e controle sobre o que roda no seu sistema.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card feature-card-lead fade-in">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
+              </span>
+              <span class="feature-tag">68 scripts</span>
+            </div>
+            <h3 class="feature-title">Uma biblioteca completa de otimizações</h3>
+            <p class="feature-desc">Desempenho, privacidade, limpeza e debloat reunidos em uma interface única. Em vez de caçar comandos soltos, você escolhe o ajuste, entende o efeito e aplica.</p>
+            <div class="feature-ledger" aria-hidden="true">
+              <span>Desempenho</span>
+              <span>Privacidade</span>
+              <span>Limpeza</span>
+              <span>Debloat</span>
+            </div>
+          </article>
+
+          <article class="feature-card fade-in">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6.2V11c0 4.7 3.2 7.9 7.5 9.5 4.3-1.6 7.5-4.8 7.5-9.5V6.2L12 3Z"/><path d="m9 12 2 2 4-5"/></svg>
+              </span>
+              <span class="feature-tag">Seguro</span>
+            </div>
+            <h3 class="feature-title">Execução com critério</h3>
+            <p class="feature-desc">O app pede administrador só quando precisa e permite criar ponto de restauração antes de aplicar mudanças.</p>
+          </article>
+
+          <article class="feature-card fade-in">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-7"/></svg>
+              </span>
+              <span class="feature-tag">Ao vivo</span>
+            </div>
+            <h3 class="feature-title">Dashboard do sistema</h3>
+            <p class="feature-desc">Acompanhe CPU, GPU, RAM e armazenamento em tempo real para entender o estado do PC antes de otimizar.</p>
+          </article>
+
+          <article class="feature-card fade-in">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14"/><path d="M9 7V5h6v2"/><path d="M7 7l1 12h8l1-12"/></svg>
+              </span>
+              <span class="feature-tag">Limpeza</span>
+            </div>
+            <h3 class="feature-title">Limpeza e debloat com controle</h3>
+            <p class="feature-desc">Remova temporários, caches e apps indesejados com seleção clara do que entra e do que sai.</p>
+          </article>
+
+          <article class="feature-card fade-in">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><path d="M12 20h.01"/></svg>
+              </span>
+              <span class="feature-tag">Rede</span>
+            </div>
+            <h3 class="feature-title">DNS, latência e velocidade</h3>
+            <p class="feature-desc">Teste a conexão, compare provedores de DNS e aplique ajustes para deixar a rede mais estável.</p>
+          </article>
+
+          <article class="feature-card fade-in">
+            <div class="feature-card-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>
+              </span>
+              <span class="feature-tag">Nativo</span>
+            </div>
+            <h3 class="feature-title">Feito para o Windows de verdade</h3>
+            <p class="feature-desc">Aplicativo desktop em Electron, com interface nativa, atualização integrada e foco em Windows 10/11 64 bits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section section-download">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="section-index">02 / Download</p>
+            <h2 class="section-title">Baixe. Instale.<br><span class="title-muted">Otimize.</span></h2>
+          </div>
+          <p class="section-lead">Instalador direto para Windows 10/11 64 bits. Sem conta, sem paywall, sem etapa extra.</p>
+        </div>
+
+        <div class="download-layout">
+          <div class="download-card fade-in">
+            <div class="download-card-head">
+              <div>
+                <p class="download-eyebrow">Instalador para Windows</p>
+                <h3 class="download-name" translate="no">FM Optimize Setup</h3>
+                <p class="download-filename" translate="no">fm-optimize-setup.exe</p>
+              </div>
+              <div class="download-size-wrap">
+                <span class="download-size-label">Tamanho</span>
+                <span class="download-size" id="sizeSetup">— MB</span>
               </div>
             </div>
-            <div class="monitor-stand" aria-hidden="true">
-              <div class="stand-neck"></div>
-              <div class="stand-base"></div>
+
+            <div class="download-steps" aria-label="Como instalar">
+              <div class="download-step">
+                <span class="step-num">1</span>
+                <div>
+                  <p class="step-title">Baixe o instalador</p>
+                  <p class="step-desc">Um único arquivo .exe, direto do GitHub.</p>
+                </div>
+              </div>
+              <div class="download-step">
+                <span class="step-num">2</span>
+                <div>
+                  <p class="step-title">Instale em poucos cliques</p>
+                  <p class="step-desc">Atalho no Menu Iniciar e na área de trabalho.</p>
+                </div>
+              </div>
+              <div class="download-step">
+                <span class="step-num">3</span>
+                <div>
+                  <p class="step-title">Escolha o que otimizar</p>
+                  <p class="step-desc">Cada script explica o que faz antes de rodar.</p>
+                </div>
+              </div>
             </div>
+
+            <div class="download-actions">
+              <a href="https://github.com/FelipeMeloGomes/FM_Optimization/releases/latest/download/fm-optimize-setup.exe" class="btn-download" target="_blank" rel="noopener" translate="no">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 19h14"/></svg>
+                <span>Baixar instalador</span>
+              </a>
+              <p class="download-meta-note">Compatível com Windows 10 e 11 (64 bits)</p>
             </div>
           </div>
-        </div>
-        <p class="hero-note">Ilustração animada — o app real mostra a sua máquina.</p>
-      </div>
-    </div>
-  </section>
 
-  <!-- AÇÕES -->
-  <section id="acoes" class="section">
-    <div class="container">
-      <p class="kicker">recursos</p>
-      <h2 class="section-title">O que o app oferece</h2>
-      <p class="section-subtitle">Ajustes explicados, execução segura e ferramentas práticas para manter o Windows rápido e limpo.</p>
-      <div class="module-list">
-        <div class="module-row fade-in">
-          <div class="module-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
-          <div>
-            <h3 class="module-name">68 scripts em um só app</h3>
-            <p class="module-desc">Desempenho, privacidade, limpeza e debloat reunidos em uma interface única para Windows 10/11.</p>
-          </div>
-          <span class="module-tag">68</span>
-        </div>
-        <div class="module-row fade-in">
-          <div class="module-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-          <div>
-            <h3 class="module-name">Execução com segurança</h3>
-            <p class="module-desc">Cada ajuste tem explicação e o app pede administrador só quando precisa. Você pode criar ponto de restauração antes de aplicar.</p>
-          </div>
-          <span class="module-tag">SAFE</span>
-        </div>
-        <div class="module-row fade-in">
-          <div class="module-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-          <div>
-            <h3 class="module-name">Dashboard e diagnóstico</h3>
-            <p class="module-desc">Veja CPU, GPU, RAM e armazenamento em tempo real e entenda o estado do seu PC antes de otimizar.</p>
-          </div>
-          <span class="module-tag">LIVE</span>
-        </div>
-        <div class="module-row fade-in">
-          <div class="module-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></div>
-          <div>
-            <h3 class="module-name">Limpeza e debloat</h3>
-            <p class="module-desc">Remova temporários, caches e apps indesejados com seleção clara e controle do que será apagado.</p>
-          </div>
-          <span class="module-tag">CLEAN</span>
-        </div>
-        <div class="module-row fade-in">
-          <div class="module-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
-          <div>
-            <h3 class="module-name">Rede, DNS e velocidade</h3>
-            <p class="module-desc">Teste sua conexão, compare provedores de DNS e aplique ajustes para melhorar latência e estabilidade.</p>
-          </div>
-          <span class="module-tag">NET</span>
-        </div>
-        <div class="module-row fade-in">
-          <div class="module-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v18H5.5A2.5 2.5 0 0 1 3 18.5z"/><path d="M13 3h5.5A2.5 2.5 0 0 1 21 5.5v3H13z"/><path d="M13 11h8v7.5a2.5 2.5 0 0 1-2.5 2.5H13z"/></svg></div>
-          <div>
-            <h3 class="module-name">Feito para Windows 10 e 11</h3>
-            <p class="module-desc">App desktop em Electron para sistemas 64 bits, com atualização integrada e interface nativa.</p>
-          </div>
-          <span class="module-tag">WIN</span>
+          <aside class="download-aside fade-in" aria-label="Antes de instalar">
+            <p class="aside-label">Antes de instalar</p>
+            <ul class="check-list">
+              <li><span class="check-icon" aria-hidden="true"></span><span>Confira o hash SHA-256 na página da release.</span></li>
+              <li><span class="check-icon" aria-hidden="true"></span><span>Alguns ajustes pedem permissão de administrador.</span></li>
+              <li><span class="check-icon" aria-hidden="true"></span><span>Você pode criar um ponto de restauração pelo próprio app.</span></li>
+              <li><span class="check-icon" aria-hidden="true"></span><span>O código-fonte do app está aberto no GitHub.</span></li>
+            </ul>
+            <a class="aside-link" href="https://github.com/FelipeMeloGomes/FM_Optimization/releases/latest" target="_blank" rel="noopener noreferrer">
+              <span>Ver release no GitHub</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </aside>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- BUILDS -->
-  <section id="builds" class="section section-dark">
-    <div class="container">
-      <p class="kicker">builds</p>
-      <h2 class="section-title">Download</h2>
-      <p class="section-subtitle">Instalador para Windows 10/11 64 bits.</p>
-      <div class="build-grid">
-        <div class="build-card fade-in">
-          <div class="build-head">
-            <h3>Instalador</h3>
-            <span class="build-filename" translate="no">fm-optimize-setup.exe</span>
+    <section id="historico" class="section">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="section-index">03 / Histórico</p>
+            <h2 class="section-title">O que mudou<br><span class="title-muted">em cada versão.</span></h2>
           </div>
-          <ul class="build-list">
-            <li>Instalação guiada passo a passo</li>
-            <li>Atalho no Menu Iniciar e Desktop</li>
-            <li>Configurações salvas automaticamente</li>
-          </ul>
-          <div class="build-foot">
-            <span class="build-size" id="sizeSetup">— MB</span>
-            <a href="https://github.com/FelipeMeloGomes/FM_Optimization/releases/latest/download/fm-optimize-setup.exe" class="btn-download" target="_blank" rel="noopener" translate="no">Baixar Setup</a>
+          <p class="section-lead">Notas de versão puxadas direto do GitHub. Transparente, sem resumo escondido.</p>
+        </div>
+
+        <div id="releasesContainer" class="releases-container">
+          <div class="releases-loading" aria-hidden="true">
+            <div class="release-skeleton"></div>
+            <div class="release-skeleton"></div>
           </div>
+          <p class="sr-only" role="status">Carregando histórico de versões.</p>
+        </div>
+        <nav class="pagination" id="releasesPagination" aria-label="Paginação do histórico de versões" hidden></nav>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-soft">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="section-index">04 / Dúvidas</p>
+            <h2 class="section-title">Antes de baixar,<br><span class="title-muted">respostas diretas.</span></h2>
+          </div>
+          <p class="section-lead">O básico que vale saber antes de rodar qualquer otimização no seu PC.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item fade-in">
+            <summary>
+              <span class="faq-question">Precisa de administrador para rodar?</span>
+              <span class="faq-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Algumas otimizações exigem permissão de administrador. O app pede elevação só quando o script precisa e mantém as ações pendentes para a próxima execução como admin.</p>
+            </div>
+          </details>
+          <details class="faq-item fade-in">
+            <summary>
+              <span class="faq-question">Funciona no Windows 10?</span>
+              <span class="faq-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Sim. O FM Optimize foi feito para Windows 10 e 11, em sistemas 64 bits.</p>
+            </div>
+          </details>
+          <details class="faq-item fade-in">
+            <summary>
+              <span class="faq-question">É seguro aplicar os ajustes?</span>
+              <span class="faq-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Cada script mostra o que vai fazer e o app registra o que foi aplicado. Antes de mexer no sistema, você pode criar um ponto de restauração — o próprio app oferece essa opção.</p>
+            </div>
+          </details>
+          <details class="faq-item fade-in">
+            <summary>
+              <span class="faq-question">Como desinstalar?</span>
+              <span class="faq-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Abra “Adicionar ou remover programas” no Windows, encontre o FM Optimize e desinstale como qualquer outro programa.</p>
+            </div>
+          </details>
+          <details class="faq-item fade-in">
+            <summary>
+              <span class="faq-question">O que vem no app?</span>
+              <span class="faq-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>São 68 scripts de desempenho, privacidade, limpeza e debloat, além de ferramentas como dashboard do sistema, limpeza, DNS, teste de velocidade e remoção de apps pré-instalados.</p>
+            </div>
+          </details>
         </div>
       </div>
-      <p class="build-note">Windows 10/11 64 bits · Algumas otimizações pedem administrador · Confira o SHA-256 antes de executar.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- HISTÓRICO -->
-  <section id="historico" class="section">
-    <div class="container">
-      <p class="kicker">histórico</p>
-      <h2 class="section-title">Histórico de versões</h2>
-      <p class="section-subtitle">Novidades de cada versão do <span translate="no">FM Optimize</span>.</p>
-      <div id="releasesContainer" class="releases-container">
-        <div class="releases-loading" aria-hidden="true">
-          <div class="release-skeleton"></div>
-          <div class="release-skeleton"></div>
+    <section class="section final-cta">
+      <div class="container final-cta-inner">
+        <div>
+          <p class="section-index">Pronto para começar</p>
+          <h2 class="final-cta-title">Deixe o Windows<br>mais leve.</h2>
         </div>
-        <p class="sr-only" role="status">Carregando histórico de versões…</p>
+        <div class="final-cta-actions">
+          <p class="final-cta-note">Gratuito, direto e feito para Windows 10/11.</p>
+          <a href="#download" class="btn-primary">
+            <span>Baixar para Windows</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 19h14"/></svg>
+          </a>
+        </div>
       </div>
-      <nav class="pagination" id="releasesPagination" aria-label="Paginação do histórico de versões" hidden></nav>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- FAQ -->
-  <section id="faq" class="section section-dark">
-    <div class="container">
-      <p class="kicker">dúvidas</p>
-      <h2 class="section-title">FAQ</h2>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>Precisa de administrador para rodar?</summary>
-          <p>Algumas otimizações exigem privilégios de administrador. O app pede elevação quando necessário e mantém pendências para a próxima execução como admin.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Funciona no Windows 10?</summary>
-          <p>Sim. O FM Optimize foi feito para Windows 10 e 11 (64 bits).</p>
-        </details>
-        <details class="faq-item">
-          <summary>É seguro aplicar os ajustes?</summary>
-          <p>Cada script tem explicação e registro do que foi aplicado. Antes de mexer no sistema, crie um ponto de restauração — o app pode fazer isso automaticamente antes de cada ajuste.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Como desinstalar?</summary>
-          <p>Vá em "Adicionar ou Remover Programas" do Windows e desinstale como qualquer outro programa.</p>
-        </details>
-        <details class="faq-item">
-          <summary>O que vem no app?</summary>
-          <p>São 68 scripts de desempenho, privacidade, limpeza e debloat, além de ferramentas como dashboard do sistema, limpeza agendada, DNS, teste de velocidade, debloat de apps e mais.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container">
-      <p><span translate="no">FM Optimize</span> — Feito por <a href="https://github.com/FelipeMeloGomes" target="_blank" rel="noopener noreferrer">Felipe Melo</a> · <a href="https://github.com/FelipeMeloGomes/FM_Optimization" target="_blank" rel="noopener noreferrer">código-fonte</a></p>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo-mark" aria-hidden="true">FM</span>
+        <div>
+          <p class="footer-name" translate="no">FM Optimize</p>
+          <p class="footer-tag">Otimização para Windows, sem mistério.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/FelipeMeloGomes/FM_Optimization" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/FelipeMeloGomes/FM_Optimization/releases/latest" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/FelipeMeloGomes" target="_blank" rel="noopener noreferrer">Felipe Melo</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Feito por <a href="https://github.com/FelipeMeloGomes" target="_blank" rel="noopener noreferrer">Felipe Melo</a>. Código-fonte disponível no GitHub.</p>
     </div>
   </footer>
 
-  <!-- BACK TO TOP -->
   <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
   </button>
 
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
