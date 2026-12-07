@@ -1,60 +1,32 @@
-# FM Optimize — Site Oficial
+# FM Optimize
 
-[![site](https://img.shields.io/badge/site-fmoptimize-0044ff?style=for-the-badge)](https://fmoptimize.vercel.app)
+Site oficial do **FM Optimize** — app desktop de otimização para Windows 10/11.
 
-Landing page do [FM Optimize](https://fmoptimize.vercel.app), app desktop de otimização do Windows.
+**[fmoptimize.vercel.app](https://fmoptimize.vercel.app)**
 
----
+## O que é
 
-## Sobre
+O FM Optimize reúne 68 scripts de otimização em um app desktop para Windows 10/11. Inclui desempenho, privacidade, limpeza e debloat em uma interface só, com explicação de cada ajuste e registro do que já foi aplicado.
 
-Página estática com informações sobre o app, download direto, changelog automático via GitHub API e FAQ. Sem build step — HTML, CSS e JavaScript puro.
+## Destaques
 
-## Funcionalidades
+- 68 scripts de otimização
+- Dashboard com CPU, GPU, RAM e armazenamento
+- Limpeza, debloat, DNS, teste de velocidade e ferramentas de rede
+- Execução com elevação apenas quando necessário
+- Opção de ponto de restauração antes de aplicar ajustes
+- Suporte a Windows 10 e 11 (64 bits)
 
-- **Console de status** — hero que simula o painel do app: telemetria em tempo real e log de otimizações
-- **Design técnico** — JetBrains Mono para dados e Inter para interface, palette âmbar/grafite sem efeitos genéricos
-- **Download dinâmico** — links e tamanhos atualizados automaticamente via GitHub Releases API
-- **Changelog** — renderiza o histórico de versões diretamente do GitHub
-- **Dark/Light mode** — toggle com persistência no localStorage
-- **Contadores animados** — números com efeito de contagem ao entrar no viewport
-- **FAQ interativo** — seções expansíveis com `<details>`
-- **Responsivo** — menu hamburger e layout adaptado para mobile
+## Download
+
+Baixe o instalador na [página de releases](https://github.com/FelipeMeloGomes/FM_Optimization/releases/latest).
 
 ## Tech Stack
 
-HTML · CSS · JavaScript · Vercel
+- HTML, CSS, JavaScript (vanilla)
+- Vercel (hosting)
+- Fontes locais (Inter, JetBrains Mono)
 
-## Desenvolvimento local
+## Código-fonte
 
-```bash
-git clone https://github.com/FelipeMeloGomes/fm-optimize-site.git
-cd fm-optimize-site
-# Abra index.html no navegador ou use um servidor local
-npx serve .
-```
-
-## Deploy
-
-O deploy é automático via Vercel a cada push na branch `main`.
-
-Domínio: [fmoptimize.vercel.app](https://fmoptimize.vercel.app)
-
-## Estrutura
-
-```
-├── index.html          # Página principal
-├── styles.css          # Design system (âmbar/grafite, dark/light theme)
-├── script.js           # Lógica: console, counters, badges, releases API
-├── manifest.json       # PWA manifest
-├── vercel.json         # Configuração do Vercel
-└── assets/
-    ├── favicon.ico
-    ├── fonts/          # Inter, JetBrains Mono
-    ├── icon-*.png      # Ícones PWA
-    └── screenshots/    # Screenshots do app
-```
-
-## Repositório principal
-
-O código-fonte do app desktop está em [FelipeMeloGomes/FM-Optimization](https://github.com/FelipeMeloGomes/FM-Optimization).
+O app desktop está em [FelipeMeloGomes/FM_Optimization](https://github.com/FelipeMeloGomes/FM_Optimization).

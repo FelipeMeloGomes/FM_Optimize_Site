@@ -1,9 +1,9 @@
 {
   "name": "FM Optimize",
   "short_name": "FM Optimize",
-  "description": "Otimização do Windows — 136 scripts de limpeza, ajustes e monitoramento",
+  "description": "Otimização do Windows com 68 scripts de desempenho, privacidade, limpeza e debloat.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0b0d11",
-  "theme_color": "#0b0d11"
+  "background_color": "#08080e",
+  "theme_color": "#08080e"
 }
